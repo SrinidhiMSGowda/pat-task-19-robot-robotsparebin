@@ -7,14 +7,23 @@ Site: https://robotsparebinindustries.com
 - Test case: open the site, log in with valid credentials, confirm the login by checking for an element on the landing page, then log out.
 - Comment what each keyword does. Push the whole project to a **public** repo.
 
+## Project structure
+```
+.gitignore
+requirements.txt
+resources/keywords.robot
+resources/variables.robot
+tests/login.robot
+```
+
 ## Setup & run
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-robot -d results tests/
+robot -d results tests/            # results/report.html, results/log.html
 ```
 
-## Rules (from the task doc)
-- [ ] Comments on every keyword
-- [ ] Whole project pushed, repo set to **Public** (private = no marks)
-- [ ] Repo URL submitted on Zen
+## Notes
+- Demo login `maria` / `thoushallnotpass` is printed on the site's own login page.
+- Keywords live in `resources/keywords.robot`, variables in `resources/variables.robot`.
+- Make the GitHub repo **Public**.
